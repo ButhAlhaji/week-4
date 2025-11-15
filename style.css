@@ -1,0 +1,42 @@
+body{
+    background-color: #C2E2FA;
+    font-family: cursive ;
+}
+
+header{
+    text-align: center;
+    color: white;
+    background-color: #1A2A4F  ;
+    font-weight: bold;
+    
+}
+
+section{
+    padding: 10px;
+    margin:10px;
+    border: 2px #1A2A4F solid;
+    border-radius: 10px;
+    background-color: #C2E2FA;
+
+}
+.hobbies{
+    background-color: #D6F4ED;
+}
+.intro{
+    background-color: #EFE9E3;
+}
+
+footer{
+    text-align: center;
+    font-size: 12px;
+    border-top: 2px #1A2A4F solid;
+}
+li::before {
+    margin: 15px;
+    content: "▸";
+    color: #1A2A4F;
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+
